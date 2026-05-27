@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedido | Zafory</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                Zafory
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="menu.html">Menú</a></li>
+                <li><a href="pedidos.html">Pedidos</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <section class="pedido-container">
+
+        <form class="pedido-form">
+
+            <h2>Formulario de Pedido</h2>
+
+            <input type="text" placeholder="Nombre del cliente" required>
+
+            <input type="text" placeholder="Dirección" required>
+
+            <input type="tel" placeholder="Teléfono" required>
+
+            <select required>
+                <option value="">Selecciona un plato</option>
+                <option>Pizza Familiar</option>
+                <option>Hamburguesa</option>
+                <option>Ensalada Fresh</option>
+                <option>Pollo Broaster</option>
+                <option>Tacos Mexicanos</option>
+                <option>Pasta alfredo</option>
+                <option>Ceviche fresh</option>
+            </select>
+
+            <input type="number" placeholder="Cantidad" required>
+
+            <button type="submit" class="btn">
+                Enviar Pedido
+            </button>
+
+            <a href="menu.html" class="back-link">
+                ← Volver al Menú
+            </a>
+
+        </form>
+
+    </section>
+
+</body>
+</html>
